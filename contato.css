@@ -1,0 +1,132 @@
+body {
+    margin: 0;
+    top: 0;
+    padding: 0;
+    font-family: Arial;
+    background-color: #e0fef4;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 40px;
+    background-color:aquamarine;
+}
+
+.contato {
+    width: 40px;
+}
+
+nav {
+    margin-left: 200px;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    gap: 100px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: larger;
+}
+
+main {
+    margin: 0 auto;
+    background-color: aquamarine;
+    width: 60%;
+    border-radius: 10px;
+    height: 500px;
+    margin-top: 105px;
+    display: flex;
+    margin-bottom: 50px;
+}
+
+section {
+    margin: 0 auto;
+    text-align: center;
+    width: 40%;
+    height: 500px;
+    border-radius: 10px;
+    margin-left: 40px;
+    display: grid;
+    grid-template-rows: 135px 100px;    
+}
+
+label{
+    display: grid;
+    margin-left: -66%;
+    grid-template-rows: 20px;
+    font-size: 12px;
+    color: black;
+}
+
+input{
+    margin: 0 auto;
+    border-radius: 10px;
+    border: 0;
+    padding: 18px;
+    width: 68%;
+    background-color: rgb(248, 246, 246);;
+    color: #E5E7EB;
+}
+
+input:focus{
+    box-shadow: 0px 0px 10px 2px rgb(7, 184, 184);
+    border: 2px solid rgb(7, 184, 184);
+    outline: none;
+}
+
+::placeholder{
+    color: #4e5156;
+}
+
+h1 {
+    margin-top: 50px;
+    font-size: 40px;
+}
+
+button{
+    margin: 0 auto;
+    width: 78%;
+    height: 50px;
+    border-radius: 10px;
+    border: none;
+    margin-bottom: -10px, 15px;
+    padding: 18px;
+    color: #E5E7EB;
+    background-color: #037d52;
+    cursor: pointer;
+}
+
+button:active{
+    background-color: #025d3d;
+    box-shadow: 0px 0px 10px 2px rgb(7, 184, 184);
+    border: 2px solid rgb(7, 184, 184);
+}
+
+.esquecisenha{
+    font-size: 11px;
+    margin-left: 43%;
+    margin-top: -10px;
+    color: #437455;
+}
+
+.semconta{
+    font-size: 12px;
+    margin-bottom: 20px;
+    color: #437455;
+}
+
+.imagem{
+    width: 50%;
+    height: 500px;
+    background-image: url('assets/imagemContato.jpg');
+    background-size: cover;
+    background-position-x: center;
+    box-shadow: inset 40px 0px 40px 50px aquamarine; 
+}

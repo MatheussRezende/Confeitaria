@@ -1,0 +1,141 @@
+body {
+    margin: 0;
+    padding: 0;
+    top: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2fcf8;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color:aquamarine;
+}
+
+.contato {
+    width: 40px;
+}
+
+nav {
+    margin-left: 200px;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    gap: 100px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: larger;
+}
+
+.bemvindoDiv {
+    text-align: center;
+    margin-top: 120px;
+    font-size: xx-large;
+}
+
+.bemvindoDiv p{
+    font-size: large;
+    margin-top: -10px;
+}
+
+.vitrine {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    margin-top: 80px;
+    text-align: center;
+}
+
+.vitrine img {
+    width: 400px;
+    height: 300px;
+    border-radius: 10px;
+    margin-top: 6px;
+}
+
+.SectionBolos {
+    text-align: center;
+    margin-top: 200px;
+    font-size: x-large;
+}
+
+.SectionBolos p{
+    font-size: medium;
+    margin-top: -10px;
+}
+
+.SectionTortas {
+    text-align: center;
+    margin-top: 200px;
+    font-size: x-large;
+}
+
+.SectionTortas p{
+    font-size: medium;
+    margin-top: -10px;
+}
+
+.SectionSobremesas {
+    text-align: center;
+    margin-top: 200px;
+    font-size: x-large;
+    margin-bottom: 40px;
+}
+
+.SectionSobremesas p{
+    font-size: medium;
+    margin-top: -10px;
+}
+
+.imagemPrinc {
+    width: 700px;
+    height: 600px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.imagemPrinc:hover {
+    transform: scale(1.02);
+    transition: 0.5s;
+}
+
+.BolosPagina {
+    text-align: center;
+}
+
+.sessao{
+    display: flex;
+    margin-left: 300px;
+    margin-bottom: 50px;
+
+}
+
+h3{
+    width: 600px;
+    text-align: justify;
+    line-height: 25px;
+    background-color: rgb(248, 246, 246);
+    padding: 6%;
+    margin-top: -1px;
+    border-radius: 10px;
+}
+
+.titulo{
+    margin-top: 80px;
+    margin-bottom: 40px;
+}
+
+.imagempagina{
+    width: 300px;
+    height: 250px;
+    border-radius: 10px;
+}
+
